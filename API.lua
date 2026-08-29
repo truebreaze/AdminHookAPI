@@ -172,7 +172,22 @@ function AdminHookAPI:AddItem(Player, Item)
 			LaserPointer = "LaserPointer",
 			RiftCandle = "RiftCandle",
 			SkeletonKey = "SkeletonKey",
-			BigBomb = "BigBomb"
+			BigBomb = "BigBomb",
+			Briefcase = "Briefcase",
+			Pizza = "Pizza",
+			PocketMirror = "PocketMirror",
+			HoneyPot = "HoneyPot",
+			Lotus = "Lotus",
+			LotusPetal = "LotusPetal",
+			Scanner = "Scanner",
+			PaperPlane = "PaperPlane",
+			WaterCup = "WaterCup",
+			Buddy = "Buddy",
+			Candy = "Candy",
+			CandyBag = "CandyBag",
+			CartToGo = "CartToGo"
+			
+
 }
 
 local args = {
@@ -246,7 +261,21 @@ function AdminHookAPI:AddItems(Player, Item)
 			LaserPointer = "LaserPointer",
 			RiftCandle = "RiftCandle",
 			SkeletonKey = "SkeletonKey",
-			BigBomb = "BigBomb"
+			BigBomb = "BigBomb",
+			Briefcase = "Briefcase",
+			Pizza = "Pizza",
+			PocketMirror = "PocketMirror",
+			HoneyPot = "HoneyPot",
+			Lotus = "Lotus",
+			LotusPetal = "LotusPetal",
+			Scanner = "Scanner",
+			PaperPlane = "PaperPlane",
+			WaterCup = "WaterCup",
+			Buddy = "Buddy",
+			Candy = "Candy",
+			CandyBag = "CandyBag",
+			CartToGo = "CartToGo"
+
 }
 
 local args = {
@@ -271,8 +300,8 @@ function AdminHookAPI:SpawnPlayerEntity(Player, Entity)
         TempConverted =  "VoidPlayer"
     end
 
-    if Entity == "A-90" or "A90" then
-        TempConverted =  "A90Player"
+    if Entity == "A-90" or "A90" or "Ransom" then
+        TempConverted =  "RansomPlayer"
     end
 
     if Entity == "Screech" then
@@ -309,14 +338,32 @@ function AdminHookAPI:SpawnServerEntity(Entity)
       "Gloombats",
       "Blitz",
       "Lookman",
-      "A-60",
-      "A-120",
+      "A-60", 	--doesn't work anymore
+      "A-120",	--doesn't work anymore
       "Jeff The Killer",
       "Sally",
-      "Monument"
+      "Monument",
+	  "Groundskeeper",
+	  "Bramble",
+	  "Surge",
+	  "Surge (Warning)", --Lightning Strike
+	  "Bash",
+	  "Scribbles",
+	  "Drone", --spawns Jeff the Killer, for some reason
+	  "Drone Stampede", --spawns Jeff the Killer, for some reason
+	  "Alma", --spawns Jeff the Killer, for some reason
+	  "Teller"
 
     }
      if not Entity then print("No Valid Entity Given") return end
+
+	 if Entity == "A-60" then
+		Entity = "Bash"
+		warn("AdminHookAPI : Replaced A-60 to Bash")
+	 elseif Entity == "A-120" then 
+		Entity = "Scribbles"
+		warn("AdminHookAPI : Replaced A-120 to Scribbles")
+	 end
 
 local args = {
 	tostring(Entity), --no clue what's happening here.
