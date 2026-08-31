@@ -357,10 +357,10 @@ function AdminHookAPI:SpawnServerEntity(Entity)
     }
      if not Entity then print("No Valid Entity Given") return end
 
-	 if Entity == "A-60" then
+	 if Entity == "A-60" or Entity == "A60" then
 		Entity = "Bash"
 		warn("AdminHookAPI : Replaced A-60 to Bash")
-	 elseif Entity == "A-120" then 
+	 elseif Entity == "A-120" or Entity == "A-120" then 
 		Entity = "Scribbles"
 		warn("AdminHookAPI : Replaced A-120 to Scribbles")
 	 end
