@@ -372,6 +372,14 @@ local args = {
 APR:FireServer(unpack(args))
 end
 
+function AdminHookAPI:DeleteAllEntities()
+local args = {
+	"DELETE ALL",
+	{}
+}
+APR:FireServer(unpack(args))
+end
+
 function AdminHookAPI:SpawnCustomEntity(FogImage,FaceImage,FogColor,FarSound,LightColor,CloseSound,EnemySpeed,EnemyDelay,EnemyDamage,EnemyRebounds)
     --I AM NOT GOING TO CHECK EVERY SINGLE VARIABLES IN THIS COMMAND, NO!!!!
 local args = {
