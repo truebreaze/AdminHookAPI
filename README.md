@@ -46,7 +46,7 @@ With AdminHookAPI, you can:
 -   Execute Admin Panel actions via code
 -   Spawn server and client entities
 -   Modify player stats
--   Give developer / invalid items (Lotus, LotusPetal, CandyBag, Candy, Buddy)
+-  ~~Give developer / invalid items (Lotus, LotusPetal, CandyBag, Candy, Buddy)~~
 -   Spawn AdminPanel entities (Supports Dev Entities, like Bramble and Groundskeeper)
 -   Control lighting
 -   Handle room events
